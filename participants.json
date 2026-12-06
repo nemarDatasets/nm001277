@@ -1,0 +1,19 @@
+{
+  "comprehension_trials": {
+    "Description": "Number of behavioral comprehension question trials recorded in Cut_Comp_Adj_behavioral.csv"
+  },
+  "comprehension_accuracy": {
+    "Description": "Proportion of correct responses on post-sentence comprehension questions in Cut_Comp_Adj_behavioral.csv"
+  },
+  "mean_rt_ms": {
+    "Description": "Mean comprehension-question reaction time in milliseconds from Cut_Comp_Adj_behavioral.csv",
+    "Units": "ms"
+  },
+  "paper_analysis_status": {
+    "Description": "Inclusion status in the final N=49 behavioral/ERP statistical analyses (Calinescu et al., 2025 Sec. 2.1; 00_README_file.txt)",
+    "Levels": {
+      "included": "Included in the final N=49 analysis sample and Cut_Comp_Adj_behavioral.csv",
+      "excluded_few_trials": "Excluded from final statistical analyses upstream due to <20 artifact-free trials per condition"
+    }
+  }
+}

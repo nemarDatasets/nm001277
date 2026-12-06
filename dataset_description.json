@@ -1,0 +1,27 @@
+{
+  "Name": "Lexical semantics trumps syntax during noun composition in predication and modification contexts: Insights from the N400 and alpha and beta band synchronization",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Lia Călinescu"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.18710/ilryhb",
+      "DOI": "10.18710/ilryhb",
+      "Version": "1.0"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1080/23273798.2025.2457975"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework BrainVision BIDS curator",
+      "Description": "Organized upstream raw INT_16 BrainVision triplets into BIDS-EEG, scrubbed New Segment timestamps, extracted raw .vmrk events, and summarized comprehension metrics in participants.tsv."
+    }
+  ]
+}

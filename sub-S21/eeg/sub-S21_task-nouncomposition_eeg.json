@@ -1,0 +1,32 @@
+{
+  "TaskName": "nouncomposition",
+  "TaskDescription": "Visual word-by-word Norwegian sentence reading paradigm (350 ms word duration, 350 ms ISI; 448 sentences across 16 blocks: 336 experimental intersective/subsective/privative adjective modification and transitive verb predication sentences in Compose vs Cut conditions plus 152 fillers, with Yes/No comprehension questions following 71% of trials; Calinescu & Baggio, 2025).",
+  "Manufacturer": "Brain Products",
+  "CapManufacturer": "Brain Products",
+  "CapManufacturersModelName": "actiCAP",
+  "SoftwareVersions": "BrainVision Recorder Professional V. 1.20.0701",
+  "EEGReference": "left mastoid",
+  "EEGPlacementScheme": "10-20",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 1000.0,
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "SoftwareFilters": {
+    "LowpassFilter": {
+      "CutoffFrequencyHz": 150.0
+    }
+  },
+  "HardwareFilters": {
+    "BandpassFilter": {
+      "LowCutoffFrequencyHz": 0.0159,
+      "HighCutoffFrequencyHz": 1000.0
+    }
+  },
+  "RecordingType": "continuous",
+  "RecordingDuration": 7146.32,
+  "InstitutionName": "Norwegian University of Science and Technology (NTNU)"
+}

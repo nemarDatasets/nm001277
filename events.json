@@ -1,0 +1,58 @@
+{
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Marker onset relative to the start of the recording",
+    "Units": "s"
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Marker duration recorded in the BrainVision .vmrk file",
+    "Units": "s"
+  },
+  "trial_type": {
+    "LongName": "BrainVision marker code",
+    "Description": "Raw BrainVision stimulus/response marker description from the upstream .vmrk file (numeric trigger-to-condition lookup table is not documented in the upstream V1.0 deposit or paper)",
+    "Levels": {
+      "S 1": "not documented upstream",
+      "S 2": "not documented upstream",
+      "S 3": "not documented upstream",
+      "S 4": "not documented upstream",
+      "S 8": "not documented upstream",
+      "S 11": "not documented upstream",
+      "S 12": "not documented upstream",
+      "S 13": "not documented upstream",
+      "S 14": "not documented upstream",
+      "S 18": "not documented upstream",
+      "S 21": "not documented upstream",
+      "S 22": "not documented upstream",
+      "S 23": "not documented upstream",
+      "S 24": "not documented upstream",
+      "S 31": "not documented upstream",
+      "S 32": "not documented upstream",
+      "S 33": "not documented upstream",
+      "S 34": "not documented upstream",
+      "S 41": "not documented upstream",
+      "S 42": "not documented upstream",
+      "S 43": "not documented upstream",
+      "S 44": "not documented upstream",
+      "S 51": "not documented upstream",
+      "S 52": "not documented upstream",
+      "S 53": "not documented upstream",
+      "S 54": "not documented upstream",
+      "S 61": "not documented upstream",
+      "S 62": "not documented upstream",
+      "S 63": "not documented upstream",
+      "S 64": "not documented upstream",
+      "S 71": "not documented upstream",
+      "S 72": "not documented upstream",
+      "S 73": "not documented upstream",
+      "S 74": "not documented upstream"
+    }
+  },
+  "marker_type": {
+    "Description": "BrainVision marker category from the upstream .vmrk file",
+    "Levels": {
+      "Stimulus": "BrainVision Stimulus marker"
+    }
+  }
+}
