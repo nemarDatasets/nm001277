@@ -23,5 +23,6 @@
       "Name": "nemar-digestion-framework BrainVision BIDS curator",
       "Description": "Organized upstream raw INT_16 BrainVision triplets into BIDS-EEG, scrubbed New Segment timestamps, extracted raw .vmrk events, and summarized comprehension metrics in participants.tsv."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001277"
 }
