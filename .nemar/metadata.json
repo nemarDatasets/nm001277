@@ -1,9 +1,67 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Lexical semantics trumps syntax during noun composition in predication and modification contexts: Insights from the N400 and alpha and beta band synchronization",
+  "description": "Continuous 32-channel scalp EEG recorded at 1,000 Hz from 49 native Norwegian-speaking adults who read Norwegian sentences word by word in a noun-composition paradigm. The design contrasts syntactic mode (predication vs modification) and adjective class (intersective, subsective, privative) across Compose and syntactic-boundary Cut contexts. The data support analyses of the N400 and alpha and beta band synchronization, and are curated in BIDS-EEG format from the DataverseNO release (creator: Lia Călinescu). The companion journal article (Călinescu & Baggio, 2025, Language, Cognition and Neuroscience) describes the dataset.",
+  "methods_description": "EEG was recorded with a Brain Products actiCAP system (32 channels, BrainVision Recorder) at 1000 Hz, referenced online to the left mastoid, with impedances below 5 kOhm. Participants read 448 Norwegian sentences (336 experimental, 152 fillers) presented word by word (350 ms word duration, 350 ms ISI) across 16 blocks. They answered Yes/No comprehension questions after 71% of trials.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Lia Călinescu": {}
   },
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Evoked Potentials",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Semantics",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Language",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Reading",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Psycholinguistics",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "N400"
+    },
+    {
+      "term": "noun composition"
+    },
+    {
+      "term": "lexical semantics"
+    },
+    {
+      "term": "syntax"
+    },
+    {
+      "term": "alpha and beta oscillations"
+    },
+    {
+      "term": "Norwegian sentence reading"
+    },
+    {
+      "term": "sentence comprehension"
+    },
+    {
+      "term": "adjective semantics"
+    },
+    {
+      "term": "neural oscillations"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18710/ilryhb",
@@ -26,14 +84,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Lexical semantics trumps syntax during noun composition in predication and modification contexts: Insights from the N400 and alpha and beta band synchronization",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "21.76 GB (104 files)"
   ],
@@ -44,44 +99,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Continuous 32-channel scalp EEG recorded at 1000 Hz from 49 native Norwegian-speaking adults as they read sentences word by word in a noun-composition paradigm. The design contrasts syntactic mode (predication vs modification) and adjective class (intersective, subsective, privative) across Compose and syntactic-boundary Cut contexts. The data support analysis of the N400 and alpha and beta band synchronization, and are organized in BIDS-EEG format. Authorship note: the author list matches the DataverseNO V1.0 creator metadata (Lia Călinescu only); the companion journal article (Călinescu & Baggio, 2025, Language, Cognition and Neuroscience) is co-authored by Giosuè Baggio, who is not a listed creator of the deposited dataset.",
-  "methods_description": "Participants read 448 Norwegian sentences (336 experimental, 152 fillers) presented one word at a time (350 ms word duration, 350 ms ISI) across 16 blocks, and answered a yes/no comprehension question after 71% of trials. EEG was recorded with a Brain Products actiCAP 32-channel system and BrainVision Recorder at 1000 Hz. The online reference was the left mastoid, and impedances were kept below 5 kOhm.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "N400"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "ERP"
-    },
-    {
-      "term": "noun composition"
-    },
-    {
-      "term": "semantics"
-    },
-    {
-      "term": "syntax"
-    },
-    {
-      "term": "language comprehension"
-    },
-    {
-      "term": "alpha and beta oscillations"
-    },
-    {
-      "term": "neural oscillations"
-    },
-    {
-      "term": "Norwegian"
-    }
-  ],
-  "source_hash": "15db658a20d5b8d9769e9fc32d181eea1efbc0c39b7fb7a794f6f9b999816313"
+  "source_hash": "a3e676f3b2da2195b298cbc2359628f3bb2ac68e1f342c716fb93acf4ec5cd7d"
 }
